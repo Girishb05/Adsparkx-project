@@ -1,0 +1,32 @@
+{
+  "data_dir": "data",
+  "index_dir": "index",
+  "retrieval": {
+    "top_k": 4,
+    "min_relevance_score": 0.12,
+    "chunk_size_chars": 900,
+    "chunk_overlap_chars": 150
+  },
+  "escalation": {
+    "enabled": true,
+    "escalate_on_no_relevant_info": true,
+    "no_match_score": 0.08,
+    "escalate_on_low_confidence": true,
+    "low_confidence_threshold": 0.15,
+    "escalate_on_repeated_dissatisfaction": true,
+    "max_unresolved_turns": 2,
+    "frustration_escalation_score": 0.7,
+    "escalate_on_sensitive_topics": true,
+    "escalate_on_explicit_request": true,
+    "billing_dispute_dollar_threshold": 500.0
+  },
+  "persona": {
+    "personas": ["technical_expert", "frustrated_user", "business_executive"],
+    "default_persona": "general_user"
+  },
+  "generation": {
+    "model": "claude-sonnet-4-6",
+    "max_tokens": 900,
+    "temperature": 0.3
+  }
+}
